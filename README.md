@@ -14,7 +14,7 @@ Requires Python 3.10 or newer. From the repository root:
 
 ```bash
 python -m unittest discover -s tests -v
-python examples/checkout_demo.py
+python -m examples.checkout_demo
 ```
 
 The demo checks out a book, prints its status, returns it, and prints the updated availability.
